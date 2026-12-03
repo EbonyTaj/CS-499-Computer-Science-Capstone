@@ -1,0 +1,23 @@
+# CS 499 - Computer Science Capstone
+# Enhancement Two: Algorithms and Data Structures
+# Author: Ebony Anderson, PMP
+# Southern New Hampshire University
+#
+# Verified Python version: 3.11.5
+# Verified operating system: Windows
+# Original verification: November 30, 2026
+# Requirements file prepared: December 1, 2026
+
+# Numerical computing and maze representation
+numpy==1.26.4
+
+# Original deep Q-learning functionality
+tensorflow==2.15.1
+tensorflow-intel==2.15.1; platform_system == "Windows"
+keras==2.15.0
+
+# Maze and shortest-path visualization
+matplotlib==3.11.2
+
+# Jupyter notebook kernel support
+ipykernel==7.4.0
