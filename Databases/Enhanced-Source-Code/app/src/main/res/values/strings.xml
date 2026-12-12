@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">EbonyAndersonInventoryApp</string>
+    <string name="login_title">Inventory App</string>
+    <string name="login_subtitle">Sign in to manage your inventory</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Log In</string>
+    <string name="create_account_button">Create Account</string>
+    <string name="new_user_prompt">New to Inventory App?</string>
+
+    <string name="inventory_title">Inventory</string>
+    <string name="inventory_subtitle">Manage your inventory items</string>
+    <string name="add_item">Add Item</string>
+    <string name="item_header">Item</string>
+    <string name="quantity_header">Quantity</string>
+    <string name="empty_inventory">No inventory items yet</string>
+    <string name="item_name_hint">Item name</string>
+    <string name="quantity_hint">Enter quantity</string>
+    <string name="inventory_row">%1$s                         %2$d</string>
+    <string name="delete_item">Delete</string>
+    <string name="action_header">Action</string>
+
+    <string name="edit_item_button">Edit</string>
+    <string name="edit_item_name_label">Item name</string>
+    <string name="edit_item_quantity_label">Quantity</string>
+    <string name="sms_settings_title">SMS Settings</string>
+    <string name="sms_settings_explanation">Alerts are off by default. When enabled, an alert is requested when an item is added with quantity 5 or less, or its quantity is reduced to 5 or less. SMS permission and service are required. Carrier charges may apply.</string>
+    <string name="sms_enable_label">Enable low-inventory SMS alerts</string>
+    <string name="sms_phone_label">Destination phone number</string>
+    <string name="sms_phone_error">Enter 3–15 digits, optionally starting with +</string>
+    <string name="sms_status_allowed">SMS permission is allowed. Alerts also require the checkbox above.</string>
+    <string name="sms_status_denied">SMS permission is not allowed. Enable alerts and Save to request it. If no prompt appears, use App permissions, then return here.</string>
+    <string name="sms_not_supported">SMS is unavailable on this device. Inventory remains usable.</string>
+    <string name="sms_save">Save</string>
+    <string name="sms_app_permissions">App permissions</string>
+    <string name="sms_settings_saved">SMS preferences saved</string>
+    <string name="sms_permission_granted">SMS permission granted. Alerts apply to future stock changes.</string>
+    <string name="sms_permission_denied">SMS permission denied. Alerts are off; inventory remains usable.</string>
+    <string name="sms_unavailable">Inventory saved. SMS could not be requested; check permission and service.</string>
+    <string name="sms_low_inventory_message">Low inventory alert: %1$s</string>
+
+</resources>
