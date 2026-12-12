@@ -64,7 +64,7 @@ If either operation fails, the database rolls back the changes so neither operat
 Rather than rebuilding the application, I focused my changes on the areas necessary to improve the database.
 
 | Source File Measurement | Result |
-|---|---|---|
+|---|---|
 | Original files | 54 |
 | Enhanced files | 59 |
 | Existing files unchanged | 53 |
@@ -83,7 +83,7 @@ Java, SQLite, Android Studio, Gradle, JUnit, Android instrumented testing, Datab
 I expanded the automated test suite from 13 to 48 tests, an increase of approximately 269.2%.
 
 | Test Category | Passed | Failed | Skipped |
-|---|---|---|
+|---|---|---|---|
 | Unit tests | 21 | 0 | 0 |
 | Android instrumented tests | 27 | 0 | 0 |
 | **Total** | **48** | **0** | **0** |
@@ -168,7 +168,7 @@ Before preparing this enhancement for publication, I wanted to make sure I was w
 I used SHA-256 to generate and compare digital fingerprints of the preserved files and their corresponding files in my original milestone submission archive.
 
 | Verification Activity | Matching Files |
-|---|---|---|
+|---|---|
 | Original source files | 54/54 |
 | Enhanced source files | 59/59 |
 | Historical testing evidence | 55/55 |
